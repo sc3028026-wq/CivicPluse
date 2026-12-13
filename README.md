@@ -108,7 +108,7 @@ npm install
 Ensure `frontend/.env` points to the backend API:
 
 ```env
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=https://civicpluse-backend-828o.onrender.com/api
 ```
 
 ---
@@ -126,7 +126,7 @@ npm run seed
 
 ## Running the Application
 
-Start Backend (`http://localhost:5000`) and Frontend (`http://localhost:5173`) in separate terminals:
+Start Backend (`https://civicpluse-backend-828o.onrender.com`) and Frontend (`http://localhost:5173`) in separate terminals:
 
 **Terminal 1 — Backend:**
 ```bash
